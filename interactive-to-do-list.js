@@ -205,7 +205,7 @@ function searchTasks() {
 // Your existing code continues here...
 // Function to calculate the remaining time for a task based on its type
 function calculateRemainingTime(taskType, totalTime, timeDone) {
-    let +Day = taskType === 'Game' ? 2 : 5; // 2 hours per day for Game, 5 for School
+    let timePerDay = taskType === 'Game' ? 2 : 5;
     let totalDaysRequired = (totalTime - timeDone) / timePerDay;
     return totalDaysRequired > 0 ? totalDaysRequired : 0;
 }
