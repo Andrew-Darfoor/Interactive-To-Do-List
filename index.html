@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive To-Do List</title>
+    <link rel="stylesheet" href="Interactive-to-do-List.css">
+</head>
+<body>
+    <div class="todo-container">
+        <h1>My To-Do List</h1>
+
+        <!-- Search bar added here -->
+        <input type="text" id="search-bar" placeholder="Search tasks..." onkeyup="searchTasks()">
+
+        <input type="text" id="task-input" placeholder="Enter a new task" />
+        <input type="date" id="due-date-input" />
+        <select id="priority-input">
+            <option value="">Priority</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+        <select id="task-type-input">
+            <option value="">Task Type</option>
+            <option value="School">School</option>
+            <option value="Work">Work</option>
+            <option value="Chore">Chore</option>
+            <option value="Show">Show</option>
+            <option value="Game">Game</option>
+            <option value="Maintenance">Maintenance</option>
+            <option value="Special Event">Special Event</option>
+        </select>
+        <button id="add-task-button">Add Task</button>
+
+        <!-- Sorting buttons -->
+        <div>
+            <button id="sort-priority">Sort by Priority</button>
+            <button id="sort-due-date">Sort by Deadline</button>
+            <button id="sort-task-type">Sort by Task Type</button>
+        </div>
+
+        <!-- Task list -->
+        <ul id="task-list"></ul>
+    </div>
+
+    <!-- Sub-task form (hidden initially) -->
+    <div class="sub-task-form" style="display: none;">
+        <input type="text" class="sub-task-input" placeholder="Enter a sub-task" />
+        <input type="date" class="sub-task-date" />
+        <select class="sub-task-priority">
+            <option value="">Priority</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+        <button class="add-sub-task-button">Add Sub-task</button>
+    </div>
+
+    <script src="interactive-to-do-list.js"></script>
+</body>
+</html>
+
+
+
+
+
